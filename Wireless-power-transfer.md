@@ -1,6 +1,6 @@
 ## Visão geral
 
-Transferência de energia a longas distancias.
+Transferência de energia a médias e longas distancias.
 
 ### Vantagens:
 * Sem torres e cabos de transmissão.
